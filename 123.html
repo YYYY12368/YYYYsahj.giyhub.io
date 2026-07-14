@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<!-- saved from url=(0193)file:///C:/Users/XOS/Desktop/%E8%BF%8E%E6%96%B0%20AI%20%E7%AD%94%E7%96%91%20_%20%E5%B1%B1%E4%B8%9C%E9%93%9D%E4%B8%9A%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%E5%A8%81%E6%B5%B7%E6%A0%A1%E5%8C%BA.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062b3a">
+  <meta name="description" content="山东铝业职业学院威海校区新生 AI 答疑平台">
+  <title>迎新 AI 答疑 | 山东铝业职业学院威海校区</title>
+  <style>
+    :root {
+      --ink: #143541;
+      --deep: #062b3a;
+      --deep-2: #073f53;
+      --ocean: #0d7187;
+      --yellow: #f2c96d;
+      --mist: #eff7f5;
+      --line: #bcd0d0;
+      --muted: #5d7a80;
+      --white: #fafdfe;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .2);
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--mist);
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; min-width: 320px; background: var(--mist); }
+    button, textarea { font: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1344px, calc(100% - 48px)); margin: 0 auto; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--yellow); font-size: 12px; font-weight: 800; letter-spacing: .16em; }
+    .eyebrow::before { content: ""; width: 32px; height: 1px; background: currentColor; }
+
+    .site-header {
+      position: fixed; inset: 0 0 auto; z-index: 30; height: 72px;
+      color: white; background: rgba(5, 35, 47, .74); backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,.11);
+    }
+    .nav-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 12px; border: 0; border-radius: 18px; padding: 4px; margin-left: -4px; color: white; background: transparent; text-align: left; transition: background .2s ease; }
+    .brand:hover { background: rgba(255,255,255,.1); }
+    .brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--yellow); color: var(--deep); font-weight: 900; font-size: 18px; }
+    .brand-title { display: block; font-size: 15px; font-weight: 800; letter-spacing: .04em; }
+    .brand-subtitle { display: block; margin-top: 2px; color: rgba(255,255,255,.58); font-size: 10px; letter-spacing: .14em; }
+    .desktop-nav { display: flex; align-items: center; gap: 32px; }
+    .desktop-nav button { border: 0; border-radius: 999px; padding: 8px 13px; color: rgba(255,255,255,.75); background: transparent; font-size: 14px; transition: color .2s ease, background .2s ease; }
+    .desktop-nav button:hover { color: white; background: rgba(255,255,255,.11); }
+    .official-link { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 9px 13px; color: #f6d784; background: rgba(242,201,109,.08); font-size: 14px; font-weight: 700; transition: color .2s ease, background .2s ease; }
+    .official-link:hover { color: white; background: rgba(255,255,255,.13); }
+    .menu-button { display: none; width: 40px; height: 40px; border: 1px solid rgba(255,255,255,.24); border-radius: 13px; color: white; background: rgba(255,255,255,.06); }
+    .mobile-nav { display: none; border-top: 1px solid rgba(255,255,255,.11); background: var(--deep); }
+    .mobile-nav.is-open { display: block; }
+    .mobile-nav .container { padding: 8px 0 14px; }
+    .mobile-nav button, .mobile-nav a { display: block; width: 100%; margin: 4px 0; border: 0; border-radius: 12px; padding: 12px; color: rgba(255,255,255,.82); background: transparent; text-align: left; font-size: 14px; }
+    .mobile-nav button:hover, .mobile-nav a:hover { background: rgba(255,255,255,.1); }
+    .mobile-nav a { color: var(--yellow); }
+
+    .hero { position: relative; min-height: 100vh; overflow: hidden; color: white; background: var(--deep); }
+    #campus-visual { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(3,25,36,.92) 0%, rgba(3,25,36,.62) 46%, rgba(3,25,36,.19) 100%), linear-gradient(0deg, rgba(3,25,36,.56), transparent 46%); }
+    .grid-overlay { position: absolute; inset: 0; z-index: 2; opacity: .32; background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 34px 34px; pointer-events: none; }
+    .hero-content { position: relative; z-index: 3; min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 128px 0 56px; }
+    .hero-copy { max-width: 690px; padding-bottom: 72px; }
+    .hero-copy h1, .guide-heading, .desk-heading { margin: 17px 0 0; font-family: "Songti SC", "STSong", Georgia, serif; font-size: clamp(42px, 6vw, 82px); font-weight: 800; line-height: 1.19; letter-spacing: 0; }
+    .hero-copy h1 em { color: var(--yellow); font-style: normal; }
+    .hero-copy p { max-width: 540px; margin: 24px 0 0; color: rgba(255,255,255,.78); font-size: 16px; line-height: 1.9; }
+    .entry-panel { display: flex; align-items: center; gap: 22px; border: 1px solid rgba(255,255,255,.48); border-radius: 24px; padding: 14px 16px; color: var(--ink); background: rgba(250,253,253,.96); box-shadow: var(--shadow); backdrop-filter: blur(12px); }
+    .entry-assistant { display: flex; align-items: center; gap: 12px; min-width: 238px; }
+    .bot-circle { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 auto; border-radius: 50%; background: var(--deep-2); color: var(--yellow); font-size: 19px; }
+    .entry-assistant b { display: block; font-size: 14px; }
+    .entry-assistant span { display: block; margin-top: 3px; overflow: hidden; color: var(--muted); font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+    .quick-list { display: flex; flex: 1; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+    .quick-button { border: 1px solid #b6c8ca; border-radius: 999px; padding: 9px 13px; color: #345a64; background: white; font-size: 12px; font-weight: 700; transition: border-color .2s, background .2s, color .2s, transform .2s; }
+    .quick-button:hover { border-color: var(--ocean); color: var(--deep); background: #e9f7f6; transform: translateY(-1px); }
+    .square-button { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 auto; border: 0; border-radius: 50%; color: white; background: var(--deep-2); font-size: 19px; transition: background .2s, transform .2s; }
+    .square-button:hover { background: var(--ocean); transform: translate(1px,-1px); }
+    .scroll-cue { position: absolute; right: 24px; bottom: 22px; z-index: 4; display: flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 8px 12px; color: rgba(255,255,255,.72); background: rgba(3,25,36,.15); font-size: 12px; }
+
+    .guide { min-height: 100vh; padding: 120px 0 80px; background: var(--mist); }
+    .guide-head { display: grid; grid-template-columns: .9fr 1.1fr; align-items: end; gap: 40px; padding-bottom: 44px; border-bottom: 1px solid var(--line); }
+    .guide-heading { color: var(--ink); font-size: clamp(39px, 4.6vw, 62px); }
+    .guide-intro { max-width: 620px; margin: 0; color: var(--muted); font-size: 15px; line-height: 2; }
+    .priority-rail { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 12px; margin: 30px 0 8px; }
+    .priority-item { position: relative; z-index: 1; min-height: 116px; overflow: hidden; border: 1px solid #bdd0d0; border-radius: 18px; padding: 19px 20px; background: rgba(255,255,255,.48); transition: transform .28s cubic-bezier(.22,1,.36,1), border-color .28s ease, background .28s ease, box-shadow .28s ease; }
+    .priority-item::after { content: ""; position: absolute; z-index: -1; top: -90px; right: -60px; width: 145px; height: 145px; border-radius: 50%; background: var(--priority-glow); opacity: 0; transform: scale(.55); transition: opacity .28s ease, transform .42s cubic-bezier(.22,1,.36,1); }
+    .priority-item:nth-child(1) { --priority: #a46515; --priority-soft: #fff3d3; --priority-glow: rgba(242,201,109,.48); border-color: #e6c261; background: #fff8e3; }
+    .priority-item:nth-child(2) { --priority: #087189; --priority-soft: #e4f5f5; --priority-glow: rgba(50,166,181,.3); }
+    .priority-item:nth-child(3) { --priority: #385f94; --priority-soft: #e9f0fc; --priority-glow: rgba(88,133,203,.28); }
+    .priority-item:hover, .priority-item:focus-visible { border-color: var(--priority); background: var(--priority-soft); box-shadow: 0 15px 28px rgba(9,62,78,.15); outline: none; transform: translateY(-7px); }
+    .priority-item:hover::after, .priority-item:focus-visible::after { opacity: 1; transform: scale(1); }
+    .priority-label { display: block; color: #5c7c80; font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+    .priority-item strong { display: block; margin-top: 9px; color: var(--ink); font-size: 18px; }
+    .priority-item:first-child strong { color: #a46515; }
+    .priority-item:hover strong, .priority-item:focus-visible strong { color: var(--priority); }
+    .priority-item small { display: block; margin-top: 6px; color: #668187; font-size: 12px; line-height: 1.5; }
+    .priority-human { display: grid; gap: 5px; margin-top: 11px; padding-top: 10px; border-top: 1px dashed #c1d0cf; }
+    .priority-human span { color: #52747a; font-size: 11px; }
+    .priority-human a { border-radius: 999px; padding: 3px 6px; color: #07566d; background: #e4f2f1; font-size: 12px; font-weight: 800; transition: background .2s, color .2s; }
+    .priority-human a:hover { color: white; background: var(--ocean); }
+    .category-grid { display: flex; align-items: flex-end; margin: 28px 0 0; padding: 28px 6px 32px; overflow: visible; }
+    .category { position: relative; z-index: 1; display: flex; min-height: 224px; flex: 0 0 20.5%; flex-direction: column; justify-content: space-between; margin-left: -3.7%; border: 1px solid color-mix(in srgb, var(--card-color) 28%, white); border-radius: 21px; padding: 27px 24px; color: var(--ink); background: var(--card-tint); text-align: left; transform: translateY(var(--card-lift)) rotate(var(--card-tilt)); box-shadow: 0 12px 25px rgba(6,43,58,.1); transition: background .24s, color .24s, border-color .24s, transform .28s cubic-bezier(.22,1,.36,1), box-shadow .28s cubic-bezier(.22,1,.36,1); }
+    .category:first-child { margin-left: 0; }
+    .category:hover { z-index: 8; border-color: var(--card-color); color: white; background: var(--card-color); box-shadow: 0 20px 38px color-mix(in srgb, var(--card-color) 35%, transparent); transform: translateY(-21px) rotate(0deg) scale(1.055); }
+    .category:active { transform: translateY(-12px) rotate(0deg) scale(.99); }
+    .category-top, .category-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .category-number { color: #688389; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+    .category:hover .category-number { color: rgba(255,255,255,.58); }
+    .category-icon { color: var(--ocean); font-size: 24px; transition: color .22s, transform .22s; }
+    .category:hover .category-icon { color: var(--yellow); transform: scale(1.12); }
+    .category-name { font-size: 18px; font-weight: 800; }
+    .category-arrow { color: #6c858a; font-size: 21px; transition: transform .2s, color .2s; }
+    .category:hover .category-arrow { color: var(--yellow); transform: translateX(4px); }
+    .guide-foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-top: 26px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .notice { display: flex; align-items: flex-start; gap: 9px; }
+    .notice strong { color: var(--ocean); }
+    .support-button { border: 1px solid #b8cfd0; border-radius: 999px; padding: 10px 14px; color: #07566d; background: white; font-size: 13px; font-weight: 800; white-space: nowrap; transition: border-color .2s, color .2s, transform .2s; }
+    .support-button:hover { border-color: #a8661e; color: #a8661e; transform: translateY(-1px); }
+
+    .desk { min-height: 100vh; padding: 116px 0 80px; color: white; background: var(--deep); }
+    .desk-layout { display: grid; grid-template-columns: .38fr .62fr; gap: 56px; }
+    .desk-side { min-height: 700px; display: flex; flex-direction: column; justify-content: space-between; }
+    .desk-heading { font-size: clamp(39px, 4.6vw, 62px); }
+    .desk-copy { max-width: 345px; margin: 23px 0 0; color: rgba(255,255,255,.67); font-size: 14px; line-height: 2; }
+    .side-note { display: flex; gap: 13px; border-top: 1px solid rgba(255,255,255,.16); border-bottom: 1px solid rgba(255,255,255,.16); padding: 20px 0; }
+    .side-note-mark { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 auto; border: 1px solid rgba(242,201,109,.45); border-radius: 50%; color: var(--yellow); font-size: 18px; }
+    .side-note b { display: block; font-size: 14px; }
+    .side-note p { margin: 5px 0 0; color: rgba(255,255,255,.66); font-size: 13px; line-height: 1.7; }
+    .chat-shell { display: flex; min-height: 700px; flex-direction: column; overflow: hidden; border: 1px solid rgba(255,255,255,.15); border-radius: 24px; color: var(--ink); background: #f9fcfb; box-shadow: var(--shadow); }
+    .chat-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid #c8d8d8; }
+    .chat-identity { display: flex; align-items: center; gap: 11px; }
+    .chat-identity .bot-circle { width: 37px; height: 37px; font-size: 16px; }
+    .chat-identity b { display: block; font-size: 14px; }
+    .chat-identity span { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .online { display: inline-flex; align-items: center; gap: 7px; color: #2d8269; font-size: 12px; }
+    .online::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #42a981; }
+    .messages { flex: 1; max-height: 490px; overflow-y: auto; padding: 26px 24px; }
+    .message { display: flex; margin-bottom: 22px; }
+    .message.user { justify-content: flex-end; }
+    .message.user .bubble { max-width: 83%; color: white; background: var(--deep-2); }
+    .assistant-name { display: flex; align-items: center; gap: 7px; color: var(--ocean); font-size: 12px; font-weight: 800; }
+    .bubble { max-width: 92%; margin-top: 7px; border: 1px solid #d1e1de; border-radius: 18px 18px 18px 5px; padding: 13px 15px; color: #294d57; background: #eaf2f0; font-size: 14px; line-height: 1.75; animation: rise .32s cubic-bezier(.22,1,.36,1) both; }
+    .message.user .bubble { border: 0; border-radius: 18px 18px 5px 18px; }
+    .answer-title { margin: 16px 0 0; padding-top: 13px; border-top: 1px solid #c7d8d5; color: var(--ink); font-weight: 800; }
+    .answer-list { margin: 9px 0 0; padding: 0; list-style: none; }
+    .answer-list li { position: relative; padding-left: 13px; }
+    .answer-list li::before { content: ""; position: absolute; top: 10px; left: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--ocean); }
+    .answer-note { margin: 11px 0 0; padding-top: 11px; border-top: 1px solid #c7d8d5; color: #628087; font-size: 12px; line-height: 1.65; }
+    .typed-copy.is-typing::after { content: ""; display: inline-block; width: 2px; height: 1.05em; margin-left: 3px; vertical-align: -2px; background: var(--ocean); animation: cursor-blink .72s steps(1) infinite; }
+    .answer-list li { animation: bullet-in .32s cubic-bezier(.22,1,.36,1) both; }
+    @keyframes cursor-blink { 50% { opacity: 0; } }
+    @keyframes bullet-in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+    .chat-compose { border-top: 1px solid #c8d8d8; padding: 16px 18px 15px; }
+    .chat-quick-list { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 11px; }
+    .chat-quick { border: 1px solid #b7c9ca; border-radius: 999px; padding: 7px 10px; color: #3e646c; background: white; font-size: 12px; transition: border-color .2s, background .2s, transform .2s; }
+    .chat-quick:hover { border-color: var(--ocean); background: #e8f5f4; transform: translateY(-1px); }
+    .composer-row { display: flex; align-items: flex-end; gap: 8px; }
+    textarea { min-height: 56px; flex: 1; resize: none; border: 1px solid #b6c9ca; border-radius: 16px; padding: 11px 13px; color: var(--ink); outline: 0; background: white; font-size: 14px; line-height: 1.5; transition: border-color .2s, box-shadow .2s; }
+    textarea:focus { border-color: var(--ocean); box-shadow: 0 0 0 3px rgba(13,113,135,.13); }
+    .send { width: 56px; height: 56px; border: 0; border-radius: 50%; color: white; background: var(--deep-2); font-size: 20px; transition: background .2s, opacity .2s, transform .2s; }
+    .send:hover { background: var(--ocean); transform: translateY(-2px); }
+    .send:disabled { cursor: not-allowed; opacity: .42; }
+    .privacy { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; color: #6b8388; font-size: 11px; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .qr-modal { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 22px; background: rgba(2,27,39,.64); opacity: 0; pointer-events: none; transition: opacity .22s ease; backdrop-filter: blur(7px); }
+    .qr-modal.is-open { opacity: 1; pointer-events: auto; }
+    .qr-modal-panel { position: relative; width: min(100%, 406px); border: 1px solid rgba(255,255,255,.6); border-radius: 28px; padding: 34px 28px 28px; color: var(--ink); background: #fafffe; box-shadow: 0 30px 90px rgba(0,0,0,.35); transform: translateY(14px) scale(.97); transition: transform .22s cubic-bezier(.22,1,.36,1); text-align: center; }
+    .qr-modal.is-open .qr-modal-panel { transform: translateY(0) scale(1); }
+    .qr-close { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid #cadbda; border-radius: 50%; color: #547078; background: white; font-size: 23px; line-height: 1; transition: color .2s, border-color .2s, transform .2s; }
+    .qr-close:hover { border-color: var(--ocean); color: var(--ocean); transform: rotate(90deg); }
+    .qr-modal-badge { display: grid; place-items: center; width: 48px; height: 48px; margin: 0 auto 14px; border-radius: 50%; color: #f7d984; background: var(--deep-2); font-size: 21px; }
+    .qr-modal h3 { margin: 0; font-size: 20px; }
+    .qr-modal p { max-width: 280px; margin: 9px auto 18px; color: #567279; font-size: 14px; line-height: 1.7; }
+    .qr-open-button { border: 0; border-radius: 999px; padding: 11px 16px; color: white; background: var(--deep-2); font-size: 14px; font-weight: 800; transition: background .2s, transform .2s; }
+    .qr-open-button:hover { background: var(--ocean); transform: translateY(-2px); }
+    .qr-image-wrap { overflow: hidden; border: 1px solid #d6e3e1; border-radius: 18px; padding: 8px; background: white; }
+    .qr-image-wrap img { display: block; width: 100%; border-radius: 12px; }
+    .qr-modal-hint { margin: 13px 0 0 !important; color: #8a9da0 !important; font-size: 12px !important; }
+    .qr-zoom-modal .qr-modal-panel { width: min(100%, 480px); }
+    .qr-zoom-modal .qr-image-wrap { max-width: 385px; margin: 0 auto; }
+    footer { padding: 26px 0 30px; color: var(--ink); background: var(--yellow); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; font-size: 13px; }
+    .footer-title { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+    .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; color: #35545d; font-size: 12px; }
+    .footer-links a { border-radius: 999px; padding: 7px 9px; background: rgba(255,255,255,.26); transition: background .2s, color .2s, transform .2s; }
+    .footer-links a:hover { color: var(--deep); background: rgba(255,255,255,.58); transform: translateY(-1px); }
+    .footer-qr-row { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(20,53,65,.16); }
+    .footer-qr-copy { min-width: 160px; }
+    .footer-qr-copy b { display: block; font-size: 13px; }
+    .footer-qr-copy span { display: block; margin-top: 4px; color: #49666d; font-size: 11px; }
+    .footer-qr-card { display: flex; align-items: center; gap: 10px; min-width: 185px; border: 1px solid rgba(20,53,65,.2); border-radius: 18px; padding: 8px 11px 8px 8px; color: var(--ink); background: rgba(255,255,255,.43); text-align: left; transition: background .2s, transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s; }
+    .footer-qr-card:hover { background: white; box-shadow: 0 10px 20px rgba(92,70,22,.16); transform: translateY(-4px) rotate(-1deg); }
+    .footer-qr-card img { width: 57px; height: 57px; border-radius: 12px; object-fit: cover; }
+    .footer-qr-card b { display: block; font-size: 13px; }
+    .footer-qr-card span { display: block; margin-top: 3px; color: #5c7478; font-size: 11px; }
+    button:focus-visible, a:focus-visible, textarea:focus-visible { outline: 3px solid rgba(242,201,109,.9); outline-offset: 3px; }
+
+    @media (max-width: 840px) {
+      .desktop-nav, .official-link { display: none; }
+      .menu-button { display: grid; place-items: center; }
+      .hero-content { padding-bottom: 34px; }
+      .hero-copy { padding-bottom: 46px; }
+      .entry-panel { align-items: flex-start; flex-direction: column; gap: 13px; }
+      .quick-list { justify-content: flex-start; }
+      .guide-head, .desk-layout { grid-template-columns: 1fr; }
+      .guide-head { gap: 20px; }
+      .desk-layout { gap: 48px; }
+      .desk-side { min-height: 0; gap: 45px; }
+      .priority-rail { grid-template-columns: 1fr 1fr; }
+      .priority-item:first-child { grid-column: span 2; }
+      .category { flex-basis: 23%; margin-left: -5.4%; padding: 24px 19px; }
+    }
+    @media (max-width: 560px) {
+      .container { width: min(100% - 32px, 1344px); }
+      .site-header { height: 64px; }
+      .hero-content { padding-top: 94px; }
+      .hero-copy { padding-bottom: 34px; }
+      .hero-copy h1 { font-size: 42px; }
+      .hero-copy p { font-size: 14px; line-height: 1.8; }
+      .entry-panel { padding: 12px; }
+      .entry-assistant { width: 100%; min-width: 0; }
+      .quick-list { gap: 6px; }
+      .quick-button { padding: 8px 9px; }
+      .scroll-cue { display: none; }
+      .guide, .desk { padding: 88px 0 58px; }
+      .guide-heading, .desk-heading { font-size: 40px; }
+      .priority-rail { grid-template-columns: 1fr; }
+      .priority-item:first-child { grid-column: auto; }
+      .category-grid { width: calc(100% + 16px); margin-left: -8px; padding: 22px 8px 26px; overflow-x: auto; }
+      .category, .category:nth-child(n) { min-height: 164px; flex-basis: 205px; margin-left: -35px; padding: 21px; }
+      .category:first-child { margin-left: 0; }
+      .guide-foot, .footer-inner { align-items: flex-start; flex-direction: column; }
+      .guide-foot { gap: 16px; }
+      .chat-shell { min-height: 640px; }
+      .chat-head, .messages { padding-left: 16px; padding-right: 16px; }
+      .messages { max-height: 450px; }
+      .chat-compose { padding: 14px; }
+      .footer-links { gap: 12px; }
+      .footer-qr-row { align-items: stretch; flex-direction: column; }
+      .footer-qr-card { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <button class="brand" onclick="scrollToSection(&#39;home&#39;)" aria-label="返回顶部">
+        <span class="brand-mark">迎</span>
+        <span><strong class="brand-title">迎新 AI 答疑</strong><small class="brand-subtitle">WEIHAI CAMPUS</small></span>
+      </button>
+      <nav class="desktop-nav" aria-label="页面导航">
+        <button onclick="scrollToSection(&#39;home&#39;)">开始答疑</button>
+        <button onclick="scrollToSection(&#39;guide&#39;)">新生指南</button>
+        <button onclick="scrollToSection(&#39;ask&#39;)">问题中心</button>
+      </nav>
+      <a class="official-link" href="https://slxy.chinalco.com.cn/" target="_blank" rel="noreferrer">学校官网 ↗</a>
+      <button class="menu-button" id="menuButton" aria-label="打开菜单" title="打开菜单">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="手机导航">
+      <div class="container">
+        <button onclick="scrollToSection(&#39;home&#39;)">开始答疑</button>
+        <button onclick="scrollToSection(&#39;guide&#39;)">新生指南</button>
+        <button onclick="scrollToSection(&#39;ask&#39;)">问题中心</button>
+        <a href="https://slxy.chinalco.com.cn/" target="_blank" rel="noreferrer">访问学校官网 ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="campus-visual" aria-label="海岸校园意象背景" width="1897" height="948"></canvas>
+      <div class="grid-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow">2026 新生服务台</div>
+          <h1>嗨，新同学。<br>威海校区的第一问，<br><em>从这里开始。</em></h1>
+          <p>报到、住宿、交通、水卡、军训与日常生活。把问题交给我，把心力留给即将开始的新生活。</p>
+        </div>
+        <div class="entry-panel">
+          <div class="entry-assistant"><span class="bot-circle">✦</span><span><b>现在想了解什么？</b><span>输入问题，或从下方快捷入口开始</span></span></div>
+          <div class="quick-list" id="heroQuickList"><button class="quick-button">报到材料</button><button class="quick-button">学费与缴费</button><button class="quick-button">宿舍与生活</button><button class="quick-button">交通到校</button><button class="quick-button">报到材料</button><button class="quick-button">学费与缴费</button><button class="quick-button">宿舍与生活</button><button class="quick-button">交通到校</button></div>
+          <button class="square-button" onclick="scrollToSection(&#39;ask&#39;)" aria-label="打开答疑工作台" title="打开答疑工作台">↗</button>
+        </div>
+      </div>
+      <button class="scroll-cue" onclick="scrollToSection(&#39;guide&#39;)">向下浏览 ↓</button>
+    </section>
+
+    <section class="guide" id="guide">
+      <div class="container">
+        <div class="guide-head">
+          <div><div class="eyebrow" style="color:#087189">NEW STUDENT FIELD GUIDE</div><h2 class="guide-heading">把入学的复杂，<br>变成一张清单。</h2></div>
+          <p class="guide-intro">平台按照新生行动顺序整理信息：先完成报到与缴费，再安顿住宿和校园服务。各项日期、费用、校门与服务安排均以学校当年通知为准。</p>
+        </div>
+        <div class="priority-rail" aria-label="重要入学信息">
+          <div class="priority-item" tabindex="0"><span class="priority-label">开学报到</span><strong>以录取通知书为准</strong><small>请优先核对今年的报到日期、校门与接站安排。</small></div>
+          <div class="priority-item" tabindex="0"><span class="priority-label">官方热线</span><strong>0631-3793001</strong><small>重要事项请通过官方渠道二次确认。</small><div class="priority-human"><span>人工学长热线：<a href="tel:19736302275">19736302275</a></span><span>人工学长微信：<a href="tel:15676712386">15676712386</a></span></div></div>
+          <div class="priority-item" tabindex="0"><span class="priority-label">校区地址</span><strong>威海南海新区大学路 1 号</strong><small>导航和入校路线以迎新通知为准。</small></div>
+        </div>
+        <div class="category-grid" id="categoryGrid"><button class="category" style="--card-color: #0b6981; --card-tint: #e4f3f5; --card-lift: 0px; --card-tilt: -2deg;"><span class="category-top"><span class="category-number">01</span><span class="category-icon">▤</span></span><span class="category-bottom"><span class="category-name">报到入学</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #a26325; --card-tint: #fcf0d8; --card-lift: 13px; --card-tilt: 1.2deg;"><span class="category-top"><span class="category-number">02</span><span class="category-icon">￥</span></span><span class="category-bottom"><span class="category-name">缴费资助</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #2d7965; --card-tint: #e4f3ea; --card-lift: -6px; --card-tilt: -1deg;"><span class="category-top"><span class="category-number">03</span><span class="category-icon">⌂</span></span><span class="category-bottom"><span class="category-name">住宿生活</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #345f8c; --card-tint: #e7eef8; --card-lift: 16px; --card-tilt: 1.6deg;"><span class="category-top"><span class="category-number">04</span><span class="category-icon">⌁</span></span><span class="category-bottom"><span class="category-name">交通快递</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #8b4e56; --card-tint: #f6e9eb; --card-lift: 2px; --card-tilt: -1.4deg;"><span class="category-top"><span class="category-number">05</span><span class="category-icon">◎</span></span><span class="category-bottom"><span class="category-name">水卡服务</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #5d628f; --card-tint: #e9eaf6; --card-lift: 12px; --card-tilt: 1deg;"><span class="category-top"><span class="category-number">06</span><span class="category-icon">◫</span></span><span class="category-bottom"><span class="category-name">军训安排</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #0b6981; --card-tint: #e4f3f5; --card-lift: 0px; --card-tilt: -2deg;"><span class="category-top"><span class="category-number">01</span><span class="category-icon">▤</span></span><span class="category-bottom"><span class="category-name">报到入学</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #a26325; --card-tint: #fcf0d8; --card-lift: 13px; --card-tilt: 1.2deg;"><span class="category-top"><span class="category-number">02</span><span class="category-icon">￥</span></span><span class="category-bottom"><span class="category-name">缴费资助</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #2d7965; --card-tint: #e4f3ea; --card-lift: -6px; --card-tilt: -1deg;"><span class="category-top"><span class="category-number">03</span><span class="category-icon">⌂</span></span><span class="category-bottom"><span class="category-name">住宿生活</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #345f8c; --card-tint: #e7eef8; --card-lift: 16px; --card-tilt: 1.6deg;"><span class="category-top"><span class="category-number">04</span><span class="category-icon">⌁</span></span><span class="category-bottom"><span class="category-name">交通快递</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #8b4e56; --card-tint: #f6e9eb; --card-lift: 2px; --card-tilt: -1.4deg;"><span class="category-top"><span class="category-number">05</span><span class="category-icon">◎</span></span><span class="category-bottom"><span class="category-name">水卡服务</span><span class="category-arrow">›</span></span></button><button class="category" style="--card-color: #5d628f; --card-tint: #e9eaf6; --card-lift: 12px; --card-tilt: 1deg;"><span class="category-top"><span class="category-number">06</span><span class="category-icon">◫</span></span><span class="category-bottom"><span class="category-name">军训安排</span><span class="category-arrow">›</span></span></button></div>
+        <div class="guide-foot">
+          <div class="notice"><strong>✓</strong><span>资料根据迎新知识库整理，涉及个人状态、费用、日期及安排时，请以官方最新通知核验。</span></div>
+          <button class="support-button" onclick="askQuestion(&#39;二级学院咨询&#39;)">需要人工咨询？查看二级学院渠道 ↗</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="desk" id="ask">
+      <div class="container desk-layout">
+        <aside class="desk-side">
+          <div>
+            <div class="eyebrow">ASK THE ONBOARDING DESK</div>
+            <h2 class="desk-heading">直接提问，<br>少一点手忙脚乱。</h2>
+            <p class="desk-copy">输入完整问题会得到更有针对性的指引。涉及个人状态、具体时间和费用的事项，请以辅导员或学校官方通知为准。</p>
+          </div>
+          <div class="side-note"><span class="side-note-mark">?</span><div><b>不确定该找谁？</b><p>可先向 AI 描述问题，或通过学校官网、官方公众号与所属二级学院确认。</p></div></div>
+        </aside>
+        <div class="chat-shell">
+          <div class="chat-head"><div class="chat-identity"><span class="bot-circle">✦</span><span><b>威海校区迎新 AI</b><small>知识库已连接 · 答复仅供参考</small></span></div><span class="online">在线</span></div>
+          <div class="messages" id="messages" aria-live="polite"><div class="message assistant"><div><div class="assistant-name">✦ 迎新 AI</div><div class="bubble"><p class="typed-copy" style="margin: 0px;">你好，新同学！我是威海校区迎新 AI 助手。你可以点选常见问题，或直接把困惑发给我。</p></div></div></div><div class="message user"><div class="bubble">宿舍与生活</div></div><div class="message assistant"><div><div class="assistant-name">✦ 迎新 AI</div><div class="bubble"><p class="typed-copy" style="margin: 0px;">宿舍房型、费用和楼宇配置由学院统一安排，新生无需自行选择床位。</p><p class="answer-title typed-copy">宿舍生活，从带对东西开始</p><ul class="answer-list"><li class="typed-copy">常见为 6 人间或 8 人间，具体分配与收费以学校安排为准</li><li class="typed-copy">床位约长 200cm、宽 90cm，可据此准备床品</li><li class="typed-copy">宿舍注意门禁、限电与查寝要求，大功率电器等违禁物品不要携带</li><li class="typed-copy">洗衣、饮水、网络等服务以所在公寓实际配置为准</li></ul><p class="answer-note typed-copy">注意：空调、洗衣房等设备配置会因宿舍楼不同而变化。</p></div></div></div><div class="message assistant"><div><div class="assistant-name">✦ 迎新 AI</div><div class="bubble"><p class="typed-copy" style="margin: 0px;">你好，新同学！我是威海校区迎新 AI 助手。你可以点选常见问题，或直接把困惑发给我。</p></div></div></div></div>
+          <div class="chat-compose">
+            <div class="chat-quick-list" id="chatQuickList"><button class="chat-quick">报到材料</button><button class="chat-quick">学费与缴费</button><button class="chat-quick">宿舍与生活</button><button class="chat-quick">交通到校</button><button class="chat-quick">水卡使用</button><button class="chat-quick">军训安排</button><button class="chat-quick">报到材料</button><button class="chat-quick">学费与缴费</button><button class="chat-quick">宿舍与生活</button><button class="chat-quick">交通到校</button><button class="chat-quick">水卡使用</button><button class="chat-quick">军训安排</button></div>
+            <form id="questionForm"><div class="composer-row"><textarea id="questionInput" rows="2" placeholder="例如：从威海站怎么到校？" aria-label="输入你的问题"></textarea><button class="send" id="sendButton" type="submit" aria-label="发送问题" title="发送问题" disabled="">↑</button></div></form>
+            <p class="privacy">▧ 请勿在对话中发送身份证号、银行卡号等个人敏感信息。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="qr-modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" aria-hidden="true">
+    <div class="qr-modal-panel">
+      <button class="qr-close" id="qrClose" type="button" aria-label="关闭二维码弹窗" title="关闭">×</button>
+      <div class="qr-modal-badge">✦</div>
+      <h3 id="qrModalTitle">这个问题还不能回答你，请加学长微信</h3>
+      <p>扫码添加学长微信，获取更贴合今年安排的人工解答。</p>
+      <div class="qr-image-wrap"><img src="./123_files/afu-wechat-qr.jpg" alt="学长微信二维码"></div>
+      <p class="qr-modal-hint">请使用微信扫一扫识别二维码</p>
+    </div>
+  </div>
+
+  <div class="qr-modal qr-zoom-modal" id="qrZoomModal" role="dialog" aria-modal="true" aria-labelledby="qrZoomTitle" aria-hidden="true">
+    <div class="qr-modal-panel">
+      <button class="qr-close" id="qrZoomClose" type="button" aria-label="关闭二维码放大窗口" title="关闭">×</button>
+      <div class="qr-modal-badge">⌁</div>
+      <h3 id="qrZoomTitle">扫码添加学长微信</h3>
+      <p id="qrZoomDescription">请使用微信扫一扫识别二维码</p>
+      <div class="qr-image-wrap"><img id="qrZoomImage" src="./123_files/afu-wechat-qr.jpg" alt="学长微信二维码"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-title"><span>▣</span>山东铝业职业学院威海校区 · 新生 AI 答疑平台</div>
+      <div class="footer-links"><a href="https://slxy.chinalco.com.cn/" target="_blank" rel="noreferrer">⌖ 学校官网</a><a href="tel:06313793001">☎ 0631-3793001</a><span>⌁ 信息更新：2026.07</span></div>
+    </div>
+    <div class="container footer-qr-row">
+      <div class="footer-qr-copy"><b>扫码资源</b><span>点击二维码可放大，方便微信扫码</span></div>
+      <button class="footer-qr-card" type="button" data-qr-src="afu-wechat-qr.jpg" data-qr-title="扫码添加学长微信" data-qr-description="用于未收录问题的人工答疑" aria-label="放大学长微信二维码"><img src="./123_files/afu-wechat-qr.jpg" alt="学长微信二维码缩略图"><span><b>学长微信</b><span>人工答疑</span></span></button>
+      <button class="footer-qr-card" type="button" data-qr-src="school-moneymaking-qr.jpg" data-qr-title="学校赚钱密码" data-qr-description="扫码了解校内项目与信息" aria-label="放大学校赚钱密码二维码"><img src="./123_files/school-moneymaking-qr.jpg" alt="学校赚钱密码二维码缩略图"><span><b>学校赚钱密码</b><span>点击放大扫码</span></span></button>
+    </div>
+  </footer>
+
+  <script>
+    const answers = {
+      "报到材料": {
+        title: "报到前，先把材料装进同一个文件袋",
+        summary: "建议优先准备证件原件、录取相关材料和档案，临出发前再核对一次官方通知。",
+        points: ["录取通知书、身份证、准考证", "密封的新生档案，请勿自行拆封", "一寸免冠证件照与学校要求的健康材料", "无法按时报到时，尽早联系学校说明情况"],
+        note: "报到日期、接站安排和所需材料可能随年度调整，请以录取通知书及迎新通知为准。"
+      },
+      "学费与缴费": {
+        title: "费用与缴费方式",
+        summary: "材料中收录了学费、教材预定费、住宿等项目；金额及缴费时间请以学校智慧校园的当年通知为准。",
+        points: ["通常通过“山东铝业职业学院智慧校园”公众号查看缴费指南", "助学贷款可按户籍地学生资助中心的要求办理", "教材费、床上用品等项目以实际通知为准，多退少补项目注意保存凭证"],
+        note: "费用信息具有时效性，平台不会替代学校的官方缴费通知。"
+      },
+      "宿舍与生活": {
+        title: "宿舍生活，从带对东西开始",
+        summary: "宿舍房型、费用和楼宇配置由学院统一安排，新生无需自行选择床位。",
+        points: ["常见为 6 人间或 8 人间，具体分配与收费以学校安排为准", "床位约长 200cm、宽 90cm，可据此准备床品", "宿舍注意门禁、限电与查寝要求，大功率电器等违禁物品不要携带", "洗衣、饮水、网络等服务以所在公寓实际配置为准"],
+        note: "空调、洗衣房等设备配置会因宿舍楼不同而变化。"
+      },
+      "交通到校": {
+        title: "到校路线与进城出行",
+        summary: "校区位于威海南海新区，优先关注当年接站安排；非接站时段可经南海新区汽车站换乘。",
+        points: ["抵达威海南海站后，可查询学校当年接站或公交安排", "威海站、威海北站等抵达后，可先前往南海新区汽车站再换乘", "周末进出市区前先留意公交班次、返校门禁和今日校园外出报备", "自驾请按照迎新通知指引从指定校门进入"],
+        note: "班次、道路状况和校门开放安排可能变化，出发前请查询官方最新信息。"
+      },
+      "水卡使用": {
+        title: "水卡怎么用？",
+        summary: "学校使用水卡，主要用于宿舍洗澡和接水；领到后请先确认卡片与账户状态。",
+        points: ["水卡用于宿舍洗澡和接水，不涉及餐饮消费", "充值、挂失地点和办理方式以校内当年公告为准", "遗失后尽快按学校渠道挂失，避免余额损失", "不要将水卡借给他人，离校前记得随身携带"]
+      },
+      "军训安排": {
+        title: "军训准备清单",
+        summary: "军训时间通常在报到后由学校统一安排，先准备防晒、防暑和基础补给用品。",
+        points: ["防晒霜、水壶、清凉贴等按个人需求准备", "军训服装、集合地点和请假要求以辅导员通知为准", "身体不适或有特殊健康情况，请及时如实报备", "不要轻信未经证实的群聊时间表"]
+      },
+      "二级学院咨询": {
+        title: "需要人工确认时，找对二级学院",
+        summary: "专业、转专业、课程安排等问题由所在二级学院答复最准确。",
+        points: ["互联网学院：计算机应用、软件、网络、数字媒体等相关专业", "智能制造与物联网学院：机电、机器人、新能源汽车等相关专业", "商学院、电子商务学院、教育与健康学院、冶金与建工学院均有对应咨询渠道", "咨询前先写清姓名、专业和具体问题，沟通会更高效"],
+        note: "联系电话和接听时段请以学院当年公布信息为准。"
+      }
+    };
+
+    const quickQuestions = ["报到材料", "学费与缴费", "宿舍与生活", "交通到校", "水卡使用", "军训安排"];
+    const categories = [
+      ["报到入学", "▤", "报到材料"], ["缴费资助", "￥", "学费与缴费"], ["住宿生活", "⌂", "宿舍与生活"],
+      ["交通快递", "⌁", "交通到校"], ["水卡服务", "◎", "水卡使用"], ["军训安排", "◫", "军训安排"]
+    ];
+    const messages = document.getElementById("messages");
+    const input = document.getElementById("questionInput");
+    const sendButton = document.getElementById("sendButton");
+    const qrModal = document.getElementById("qrModal");
+    const qrClose = document.getElementById("qrClose");
+    const qrZoomModal = document.getElementById("qrZoomModal");
+    const qrZoomClose = document.getElementById("qrZoomClose");
+    const qrZoomImage = document.getElementById("qrZoomImage");
+    const qrZoomTitle = document.getElementById("qrZoomTitle");
+    const qrZoomDescription = document.getElementById("qrZoomDescription");
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+      document.getElementById("mobileNav").classList.remove("is-open");
+      document.getElementById("menuButton").textContent = "☰";
+      document.getElementById("menuButton").setAttribute("aria-label", "打开菜单");
+    }
+
+    function createQuickButton(question, className) {
+      const button = document.createElement("button");
+      button.className = className;
+      button.textContent = question;
+      button.addEventListener("click", () => askQuestion(question));
+      return button;
+    }
+
+    function renderControls() {
+      const heroList = document.getElementById("heroQuickList");
+      quickQuestions.slice(0, 4).forEach((question) => heroList.appendChild(createQuickButton(question, "quick-button")));
+      const chatList = document.getElementById("chatQuickList");
+      quickQuestions.forEach((question) => chatList.appendChild(createQuickButton(question, "chat-quick")));
+      const categoryGrid = document.getElementById("categoryGrid");
+      const palette = [
+        ["#0b6981", "#e4f3f5", "0px", "-2deg"],
+        ["#a26325", "#fcf0d8", "13px", "1.2deg"],
+        ["#2d7965", "#e4f3ea", "-6px", "-1deg"],
+        ["#345f8c", "#e7eef8", "16px", "1.6deg"],
+        ["#8b4e56", "#f6e9eb", "2px", "-1.4deg"],
+        ["#5d628f", "#e9eaf6", "12px", "1deg"]
+      ];
+      categories.forEach(([label, icon, question], index) => {
+        const button = document.createElement("button");
+        button.className = "category";
+        button.style.setProperty("--card-color", palette[index][0]);
+        button.style.setProperty("--card-tint", palette[index][1]);
+        button.style.setProperty("--card-lift", palette[index][2]);
+        button.style.setProperty("--card-tilt", palette[index][3]);
+        button.innerHTML = `<span class="category-top"><span class="category-number">0${index + 1}</span><span class="category-icon">${icon}</span></span><span class="category-bottom"><span class="category-name">${label}</span><span class="category-arrow">›</span></span>`;
+        button.addEventListener("click", () => askQuestion(question));
+        categoryGrid.appendChild(button);
+      });
+    }
+
+    function addUserMessage(text) {
+      const row = document.createElement("div");
+      row.className = "message user";
+      const bubble = document.createElement("div");
+      bubble.className = "bubble";
+      bubble.textContent = text;
+      row.appendChild(bubble);
+      messages.appendChild(row);
+    }
+
+    let responseQueue = Promise.resolve();
+
+    function typeText(element, text, speed = 14) {
+      return new Promise((resolve) => {
+        let index = 0;
+        element.classList.add("typed-copy", "is-typing");
+        const write = () => {
+          element.textContent = text.slice(0, index);
+          messages.scrollTop = messages.scrollHeight;
+          if (index < text.length) { index += 1; window.setTimeout(write, speed); }
+          else { element.classList.remove("is-typing"); resolve(); }
+        };
+        write();
+      });
+    }
+
+    function pause(milliseconds) { return new Promise((resolve) => window.setTimeout(resolve, milliseconds)); }
+
+    async function addAssistantMessage(text, answer) {
+      const row = document.createElement("div");
+      row.className = "message assistant";
+      const content = document.createElement("div");
+      const name = document.createElement("div");
+      name.className = "assistant-name";
+      name.textContent = "✦ 迎新 AI";
+      const bubble = document.createElement("div");
+      bubble.className = "bubble";
+      const summary = document.createElement("p");
+      summary.style.margin = "0";
+      bubble.appendChild(summary);
+      content.appendChild(name);
+      content.appendChild(bubble);
+      row.appendChild(content);
+      messages.appendChild(row);
+      await typeText(summary, text);
+      if (answer) {
+        const title = document.createElement("p");
+        title.className = "answer-title";
+        bubble.appendChild(title);
+        await typeText(title, answer.title, 18);
+        const list = document.createElement("ul");
+        list.className = "answer-list";
+        bubble.appendChild(list);
+        for (const point of answer.points) {
+          const item = document.createElement("li");
+          list.appendChild(item);
+          await typeText(item, point, 11);
+          await pause(90);
+        }
+        if (answer.note) { const note = document.createElement("p"); note.className = "answer-note"; bubble.appendChild(note); await typeText(note, "注意：" + answer.note, 11); }
+      }
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    function queueAssistantMessage(text, answer) {
+      responseQueue = responseQueue.then(() => addAssistantMessage(text, answer));
+      return responseQueue;
+    }
+
+    function findAnswer(question) {
+      const clean = question.replace(/\s/g, "");
+      if (answers[question]) return answers[question];
+      if (/报到|材料|档案|通知书/.test(clean)) return answers["报到材料"];
+      if (/宿舍|床|寝室|空调/.test(clean)) return answers["宿舍与生活"];
+      if (/车站|公交|怎么去|交通|快递/.test(clean)) return answers["交通到校"];
+      if (/钱|学费|缴费|助学|贷款/.test(clean)) return answers["学费与缴费"];
+      if (/水卡/.test(clean)) return answers["水卡使用"];
+      if (/军训/.test(clean)) return answers["军训安排"];
+      if (/专业|学院|转专业|课程|老师/.test(clean)) return answers["二级学院咨询"];
+      return null;
+    }
+
+    function askQuestion(question) {
+      const text = question.trim();
+      if (!text) return;
+      addUserMessage(text);
+      const answer = findAnswer(text);
+      if (!answer) {
+        input.value = "";
+        updateSendState();
+        showQrModal();
+        window.setTimeout(() => { messages.scrollTop = messages.scrollHeight; }, 320);
+        return;
+      }
+      queueAssistantMessage(answer.summary, answer);
+      input.value = "";
+      updateSendState();
+      scrollToSection("ask");
+      window.setTimeout(() => { messages.scrollTop = messages.scrollHeight; }, 320);
+    }
+
+    function updateSendState() { sendButton.disabled = !input.value.trim(); }
+
+    function showQrModal() {
+      qrModal.classList.add("is-open");
+      qrModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      qrClose.focus();
+    }
+
+    function closeQrModal() {
+      qrModal.classList.remove("is-open");
+      qrModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      input.focus();
+    }
+
+    function openQrZoom(source, title, description) {
+      qrZoomImage.src = source;
+      qrZoomImage.alt = title;
+      qrZoomTitle.textContent = title;
+      qrZoomDescription.textContent = description;
+      qrZoomModal.classList.add("is-open");
+      qrZoomModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      qrZoomClose.focus();
+    }
+
+    function closeQrZoom() {
+      qrZoomModal.classList.remove("is-open");
+      qrZoomModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("questionForm").addEventListener("submit", (event) => { event.preventDefault(); askQuestion(input.value); });
+    input.addEventListener("input", updateSendState);
+    input.addEventListener("keydown", (event) => { if (event.key === "Enter" && !event.shiftKey) { event.preventDefault(); askQuestion(input.value); } });
+    qrClose.addEventListener("click", closeQrModal);
+    qrModal.addEventListener("click", (event) => { if (event.target === qrModal) closeQrModal(); });
+    qrZoomClose.addEventListener("click", closeQrZoom);
+    qrZoomModal.addEventListener("click", (event) => { if (event.target === qrZoomModal) closeQrZoom(); });
+    document.querySelectorAll(".footer-qr-card").forEach((card) => {
+      card.addEventListener("click", () => openQrZoom(card.dataset.qrSrc, card.dataset.qrTitle, card.dataset.qrDescription));
+    });
+    window.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      if (qrZoomModal.classList.contains("is-open")) closeQrZoom();
+      else if (qrModal.classList.contains("is-open")) closeQrModal();
+    });
+    document.getElementById("menuButton").addEventListener("click", () => {
+      const nav = document.getElementById("mobileNav");
+      const isOpen = nav.classList.toggle("is-open");
+      document.getElementById("menuButton").textContent = isOpen ? "×" : "☰";
+      document.getElementById("menuButton").setAttribute("aria-label", isOpen ? "关闭菜单" : "打开菜单");
+    });
+
+    let sunTarget = .5;
+    let sunProgress = .5;
+    let visualFrame = null;
+    let canvasWidth = 0;
+    let canvasHeight = 0;
+    let canvasRatio = 0;
+
+    function drawCampusVisual() {
+      const canvas = document.getElementById("campus-visual");
+      const context = canvas.getContext("2d");
+      const ratio = Math.min(window.devicePixelRatio || 1, 2);
+      const width = canvas.clientWidth;
+      const height = canvas.clientHeight;
+      if (width !== canvasWidth || height !== canvasHeight || ratio !== canvasRatio) {
+        canvas.width = Math.round(width * ratio);
+        canvas.height = Math.round(height * ratio);
+        canvasWidth = width;
+        canvasHeight = height;
+        canvasRatio = ratio;
+      }
+      context.setTransform(ratio, 0, 0, ratio, 0, 0);
+      context.clearRect(0, 0, width, height);
+      const sky = context.createLinearGradient(0, 0, 0, height);
+      sky.addColorStop(0, "#173d51"); sky.addColorStop(.48, "#39738a"); sky.addColorStop(.49, "#5f9ca9"); sky.addColorStop(1, "#0f4f66");
+      context.fillStyle = sky; context.fillRect(0, 0, width, height);
+      const sunX = width * (.22 + sunProgress * .56);
+      const edgeDistance = Math.abs(sunProgress - .5) * 2;
+      const sunY = height * (.17 + .13 * edgeDistance * edgeDistance);
+      const sunRadius = Math.max(34, width * .035);
+      const sun = context.createRadialGradient(sunX, sunY, 0, sunX, sunY, width * .25);
+      sun.addColorStop(0, "rgba(255,232,175,.66)"); sun.addColorStop(1, "rgba(255,232,175,0)");
+      context.fillStyle = sun; context.fillRect(0, 0, width, height);
+      context.fillStyle = "rgba(241,203,116,.7)"; context.beginPath(); context.arc(sunX, sunY, sunRadius, 0, Math.PI * 2); context.fill();
+      context.fillStyle = "rgba(218,240,237,.48)";
+      [[.12,.23,.09,.016],[.35,.17,.13,.017],[.64,.31,.1,.014],[.84,.14,.12,.012]].forEach(([x,y,w,h]) => { context.beginPath(); context.ellipse(width*x, height*y, width*w, height*h, 0, 0, Math.PI*2); context.fill(); });
+      const seaY = height * .55;
+      context.fillStyle = "rgba(16,103,125,.72)"; context.fillRect(0, seaY, width, height - seaY);
+      for (let row = 0; row < 20; row += 1) { const y = seaY + row * 18; context.strokeStyle = `rgba(224,246,243,${.18 - row * .006})`; context.lineWidth = 1; for (let x = (row % 2) * 37; x < width; x += 112) { context.beginPath(); context.moveTo(x, y); context.lineTo(x + 54 + row * 3, y); context.stroke(); } }
+      context.fillStyle = "#215568"; context.beginPath(); context.moveTo(0, height*.63); context.lineTo(width*.18, height*.58); context.lineTo(width*.38, height*.62); context.lineTo(width*.57, height*.55); context.lineTo(width*.77, height*.59); context.lineTo(width, height*.54); context.lineTo(width, height); context.lineTo(0, height); context.fill();
+      const buildingY = height * .52;
+      function building(x, w, h, color) { context.fillStyle = color; context.fillRect(x, buildingY - h, w, h); context.fillStyle = "rgba(237,220,164,.35)"; for (let yy = buildingY-h+20; yy < buildingY-18; yy += 20) { for (let xx = x+12; xx < x+w-8; xx += 22) context.fillRect(xx, yy, 7, 8); } }
+      building(width*.56, width*.18, height*.20, "#174859"); building(width*.73, width*.15, height*.29, "#133e4e"); building(width*.86, width*.14, height*.16, "#1d5663");
+      context.fillStyle = "#f0ca6f"; context.fillRect(width*.73, buildingY-height*.29-6, width*.15, 6);
+      context.fillStyle = "#0d3d4c"; for (let x=width*.45; x<width*1.04; x+=36) { const h=height*(.08+((Math.sin(x*.08)+1)*.025)); context.beginPath(); context.arc(x, buildingY, 23, Math.PI, 0); context.fill(); context.fillRect(x-23, buildingY, 46, h); }
+      context.fillStyle = "rgba(255,255,255,.15)"; context.fillRect(0, 0, width, height);
+    }
+
+    function animateCampusVisual() {
+      sunProgress += (sunTarget - sunProgress) * .065;
+      drawCampusVisual();
+      if (Math.abs(sunTarget - sunProgress) > .0008) visualFrame = window.requestAnimationFrame(animateCampusVisual);
+      else { sunProgress = sunTarget; visualFrame = null; drawCampusVisual(); }
+    }
+
+    function scheduleCampusVisual() {
+      if (visualFrame === null) visualFrame = window.requestAnimationFrame(animateCampusVisual);
+    }
+
+    const heroSection = document.getElementById("home");
+    heroSection.addEventListener("pointermove", (event) => {
+      if (event.pointerType === "touch") return;
+      const bounds = heroSection.getBoundingClientRect();
+      sunTarget = Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width));
+      scheduleCampusVisual();
+    });
+    heroSection.addEventListener("pointerleave", () => { sunTarget = .5; scheduleCampusVisual(); });
+
+    renderControls();
+    queueAssistantMessage("你好，新同学！我是威海校区迎新 AI 助手。你可以点选常见问题，或直接把困惑发给我。", null);
+    updateSendState();
+    drawCampusVisual();
+    window.addEventListener("resize", drawCampusVisual);
+  </script>
+
+
+</body></html>
